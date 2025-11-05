@@ -8,7 +8,7 @@ Repository ini berisi hasil dari **Percobaan 2** mata kuliah Praktikum Jaringan 
 
 ## 💾 Link File Packet Tracer
 Karena ukuran file terlalu besar, file `.pkt` disimpan melalui Google Drive berikut:  
-🔗 [Download file Packet Tracer di sini]([https://drive.google.com/xxxxx](https://drive.google.com/file/d/18h78AZBGskWeUCfffa51RW6n3TFj2n2j/view?usp=drive_link))
+🔗 [Download file Packet Tracer di sini](https://drive.google.com/file/d/18h78AZBGskWeUCfffa51RW6n3TFj2n2j/view?usp=drive_link)
 
 
 ## 🎥 Video Penjelasan
