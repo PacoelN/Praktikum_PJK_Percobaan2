@@ -2,10 +2,14 @@
 
 Repository ini berisi hasil dari **Percobaan 2** mata kuliah Praktikum Jaringan Komputer.
 
-## 📂 File yang Disertakan
-- **Percobaan2.pkt** → File simulasi Cisco Packet Tracer  
+## 📂 File yang Disertakan  
 - **ping_gagal.png** → Screenshot saat ping belum berhasil  
-- **ping_berhasil.png** → Screenshot saat ping berhasil  
+- **ping_berhasil.png** → Screenshot saat ping berhasil
+
+## 💾 Link File Packet Tracer
+Karena ukuran file terlalu besar, file `.pkt` disimpan melalui Google Drive berikut:  
+🔗 [Download file Packet Tracer di sini]([https://drive.google.com/xxxxx](https://drive.google.com/file/d/18h78AZBGskWeUCfffa51RW6n3TFj2n2j/view?usp=drive_link))
+
 
 ## 🎥 Video Penjelasan
 Penjelasan lengkap mengenai percobaan ini dapat dilihat pada video YouTube berikut:  
